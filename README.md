@@ -788,4 +788,6 @@
 10. DB.java - 数据库类（数据存储）
 11. App.java - 主程序及用户界面
 
+[Git仓库](https://github.com/lanbinfeng04/sdrms.git)
+
 由于篇幅限制，完整源代码请参见提交的源文件。
