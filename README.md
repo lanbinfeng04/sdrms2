@@ -22,3 +22,7 @@ Windows:
 
     ./run.bat
 
+## 设计报告
+
+[报告.md](报告.md)
+
