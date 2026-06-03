@@ -1,1 +1,1 @@
-java -class-path target/classes cn.edu.gxnzd.App
+java --class-path target/classes cn.edu.gxnzd.App
