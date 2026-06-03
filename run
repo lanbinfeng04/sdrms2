@@ -1,0 +1,6 @@
+#!/bin/sh
+
+java --version
+
+java --class-path target/classes cn.edu.gxnzd.App
+
